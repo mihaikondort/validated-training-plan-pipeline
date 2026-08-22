@@ -1,0 +1,660 @@
+{
+  "profile": {
+    "modality": "endurance",
+    "sessionsPerWeek": 4,
+    "maxSessionMinutes": 50,
+    "experience": "novice",
+    "goal": "run a 10k",
+    "weeksUntilGoal": 8,
+    "availableDays": null,
+    "equipment": [
+      "trainers"
+    ],
+    "constraints": [
+      "dodgy left knee from years ago",
+      "no gym access",
+      "training location: park"
+    ],
+    "assumptionsMade": [
+      "availableDays set to null - user did not specify which days of the week they can train"
+    ]
+  },
+  "plan": {
+    "weeks": [
+      {
+        "week": 1,
+        "phase": "Base Building",
+        "sessions": [
+          {
+            "day": "mon",
+            "type": "easy run",
+            "intensity": "easy",
+            "durationMin": 25,
+            "equipment": [
+              "trainers"
+            ],
+            "notes": "Start conservative. Focus on relaxed form and landing softly to protect the knee. Run/walk if needed."
+          },
+          {
+            "day": "wed",
+            "type": "easy run",
+            "intensity": "easy",
+            "durationMin": 30,
+            "equipment": [
+              "trainers"
+            ],
+            "notes": "Maintain easy conversational pace. Monitor knee - stop if any sharp pain."
+          },
+          {
+            "day": "fri",
+            "type": "easy run with strides",
+            "intensity": "moderate",
+            "durationMin": 30,
+            "equipment": [
+              "trainers"
+            ],
+            "notes": "Easy run with 4x20sec pickups at the end. Strides improve form and leg turnover."
+          },
+          {
+            "day": "sun",
+            "type": "long run",
+            "intensity": "easy",
+            "durationMin": 35,
+            "equipment": [
+              "trainers"
+            ],
+            "notes": "Longest run of the week but still easy pace. Build endurance gradually."
+          }
+        ]
+      },
+      {
+        "week": 2,
+        "phase": "Base Building",
+        "sessions": [
+          {
+            "day": "mon",
+            "type": "easy run",
+            "intensity": "easy",
+            "durationMin": 30,
+            "equipment": [
+              "trainers"
+            ],
+            "notes": "Comfortable pace, focus on consistent effort."
+          },
+          {
+            "day": "wed",
+            "type": "tempo intervals",
+            "intensity": "moderate",
+            "durationMin": 35,
+            "equipment": [
+              "trainers"
+            ],
+            "notes": "10min easy warm-up, 3x5min at comfortably hard pace with 2min recovery jog, 5min cool-down."
+          },
+          {
+            "day": "fri",
+            "type": "easy run",
+            "intensity": "easy",
+            "durationMin": 32,
+            "equipment": [
+              "trainers"
+            ],
+            "notes": "Recovery-paced run to consolidate fitness."
+          },
+          {
+            "day": "sun",
+            "type": "long run",
+            "intensity": "easy",
+            "durationMin": 38,
+            "equipment": [
+              "trainers"
+            ],
+            "notes": "Build volume slightly. Stay relaxed and keep effort conversational."
+          }
+        ]
+      },
+      {
+        "week": 3,
+        "phase": "Build",
+        "sessions": [
+          {
+            "day": "tue",
+            "type": "easy run",
+            "intensity": "easy",
+            "durationMin": 30,
+            "equipment": [
+              "trainers"
+            ],
+            "notes": "Steady easy effort, good for active recovery."
+          },
+          {
+            "day": "thu",
+            "type": "interval workout",
+            "intensity": "hard",
+            "durationMin": 41,
+            "equipment": [
+              "trainers"
+            ],
+            "notes": "10min warm-up, 6x2min at 10k goal pace with 90sec jog recovery, 8min cool-down. This builds speed endurance."
+          },
+          {
+            "day": "sat",
+            "type": "easy run",
+            "intensity": "easy",
+            "durationMin": 31,
+            "equipment": [
+              "trainers"
+            ],
+            "notes": "Keep it light and easy."
+          },
+          {
+            "day": "sun",
+            "type": "long run",
+            "intensity": "easy",
+            "durationMin": 43,
+            "equipment": [
+              "trainers"
+            ],
+            "notes": "Longest run so far. Maintain easy conversational pace throughout."
+          }
+        ]
+      },
+      {
+        "week": 4,
+        "phase": "Recovery",
+        "sessions": [
+          {
+            "day": "mon",
+            "type": "easy run",
+            "intensity": "easy",
+            "durationMin": 26,
+            "equipment": [
+              "trainers"
+            ],
+            "notes": "Recovery week - reduce volume to absorb training adaptations. Listen to your knee."
+          },
+          {
+            "day": "wed",
+            "type": "easy run with strides",
+            "intensity": "easy",
+            "durationMin": 30,
+            "equipment": [
+              "trainers"
+            ],
+            "notes": "Easy run with 4x20sec strides. Keep it relaxed."
+          },
+          {
+            "day": "fri",
+            "type": "easy run",
+            "intensity": "easy",
+            "durationMin": 25,
+            "equipment": [
+              "trainers"
+            ],
+            "notes": "Short and easy recovery session."
+          },
+          {
+            "day": "sun",
+            "type": "long run",
+            "intensity": "easy",
+            "durationMin": 34,
+            "equipment": [
+              "trainers"
+            ],
+            "notes": "Reduced long run for recovery week. Stay fresh."
+          }
+        ]
+      },
+      {
+        "week": 5,
+        "phase": "Build",
+        "sessions": [
+          {
+            "day": "mon",
+            "type": "easy run",
+            "intensity": "easy",
+            "durationMin": 30,
+            "equipment": [
+              "trainers"
+            ],
+            "notes": "Back to building. Easy aerobic effort."
+          },
+          {
+            "day": "wed",
+            "type": "easy run with strides",
+            "intensity": "easy",
+            "durationMin": 33,
+            "equipment": [
+              "trainers"
+            ],
+            "notes": "Easy run with 4x20sec strides to maintain sharpness."
+          },
+          {
+            "day": "fri",
+            "type": "threshold run",
+            "intensity": "hard",
+            "durationMin": 39,
+            "equipment": [
+              "trainers"
+            ],
+            "notes": "10min warm-up, 18min at comfortably hard/steady pace, 11min cool-down. Builds lactate threshold."
+          },
+          {
+            "day": "sun",
+            "type": "long run",
+            "intensity": "easy",
+            "durationMin": 48,
+            "equipment": [
+              "trainers"
+            ],
+            "notes": "Peak long run. Stay conversational and controlled."
+          }
+        ]
+      },
+      {
+        "week": 6,
+        "phase": "Peak",
+        "sessions": [
+          {
+            "day": "tue",
+            "type": "easy run",
+            "intensity": "easy",
+            "durationMin": 30,
+            "equipment": [
+              "trainers"
+            ],
+            "notes": "Comfortable pace, maintain form."
+          },
+          {
+            "day": "thu",
+            "type": "easy run with strides",
+            "intensity": "easy",
+            "durationMin": 30,
+            "equipment": [
+              "trainers"
+            ],
+            "notes": "Easy run with 6x20sec strides to stay sharp."
+          },
+          {
+            "day": "sat",
+            "type": "race pace intervals",
+            "intensity": "hard",
+            "durationMin": 45,
+            "equipment": [
+              "trainers"
+            ],
+            "notes": "10min warm-up, 5x3min at 10k race pace with 90sec recovery, 10min cool-down. Dial in goal pace."
+          },
+          {
+            "day": "sun",
+            "type": "long run",
+            "intensity": "easy",
+            "durationMin": 45,
+            "equipment": [
+              "trainers"
+            ],
+            "notes": "Comfortable long run at easy pace. Build endurance."
+          }
+        ]
+      },
+      {
+        "week": 7,
+        "phase": "Taper",
+        "sessions": [
+          {
+            "day": "mon",
+            "type": "easy run",
+            "intensity": "easy",
+            "durationMin": 27,
+            "equipment": [
+              "trainers"
+            ],
+            "notes": "Taper begins - reduce volume but maintain some intensity to stay sharp."
+          },
+          {
+            "day": "wed",
+            "type": "short intervals",
+            "intensity": "hard",
+            "durationMin": 35,
+            "equipment": [
+              "trainers"
+            ],
+            "notes": "10min warm-up, 5x1min at 10k pace with 1min recovery, 10min cool-down. Keep legs sharp without fatigue."
+          },
+          {
+            "day": "fri",
+            "type": "easy run",
+            "intensity": "easy",
+            "durationMin": 19,
+            "equipment": [
+              "trainers"
+            ],
+            "notes": "Very easy shake-out run."
+          },
+          {
+            "day": "sun",
+            "type": "easy run with strides",
+            "intensity": "easy",
+            "durationMin": 34,
+            "equipment": [
+              "trainers"
+            ],
+            "notes": "Easy run with 4x20sec strides. Feel fresh and loose."
+          }
+        ]
+      },
+      {
+        "week": 8,
+        "phase": "Race Week",
+        "sessions": [
+          {
+            "day": "mon",
+            "type": "easy run",
+            "intensity": "easy",
+            "durationMin": 15,
+            "equipment": [
+              "trainers"
+            ],
+            "notes": "Very easy, just keep the legs moving. Trust your training."
+          },
+          {
+            "day": "wed",
+            "type": "race prep run",
+            "intensity": "moderate",
+            "durationMin": 25,
+            "equipment": [
+              "trainers"
+            ],
+            "notes": "10min easy, 3x2min at race pace with 90sec recovery, 5min cool-down. Final sharpener."
+          },
+          {
+            "day": "fri",
+            "type": "easy run",
+            "intensity": "easy",
+            "durationMin": 24,
+            "equipment": [
+              "trainers"
+            ],
+            "notes": "Very short and easy. Rest and prepare mentally for race day."
+          },
+          {
+            "day": "sun",
+            "type": "RACE DAY - 10k",
+            "intensity": "hard",
+            "durationMin": 26,
+            "equipment": [
+              "trainers"
+            ],
+            "notes": "GOAL RACE! Warm up 10min easy, race your 10k with confidence. Start controlled, finish strong. You're ready!"
+          }
+        ]
+      }
+    ]
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "violations": [
+        {
+          "tier": 2,
+          "ruleId": "END_LONG_SESSION_SHARE",
+          "week": 3,
+          "observed": "31.0% of weekly volume (45min of 145min)",
+          "expected": "<= 30.0% (i.e. <= 43min)",
+          "note": "Daniels: long run should not exceed 25-30% of weekly volume. [cited]"
+        },
+        {
+          "tier": 2,
+          "ruleId": "END_LONG_SESSION_SHARE",
+          "week": 4,
+          "observed": "30.4% of weekly volume (35min of 115min)",
+          "expected": "<= 30.0% (i.e. <= 34min)",
+          "note": "Daniels: long run should not exceed 25-30% of weekly volume. [cited]"
+        },
+        {
+          "tier": 2,
+          "ruleId": "END_LONG_SESSION_SHARE",
+          "week": 5,
+          "observed": "33.3% of weekly volume (50min of 150min)",
+          "expected": "<= 30.0% (i.e. <= 45min)",
+          "note": "Daniels: long run should not exceed 25-30% of weekly volume. [cited]"
+        },
+        {
+          "tier": 2,
+          "ruleId": "END_EASY_SHARE",
+          "week": 5,
+          "observed": "2/4 easy (50%)",
+          "expected": ">= 75% of sessions",
+          "note": "Polarized/pyramidal models agree on a large easy base. Counted by session, not time-in-zone. [cited]"
+        },
+        {
+          "tier": 2,
+          "ruleId": "END_EASY_SHARE",
+          "week": 6,
+          "observed": "2/4 easy (50%)",
+          "expected": ">= 75% of sessions",
+          "note": "Polarized/pyramidal models agree on a large easy base. Counted by session, not time-in-zone. [cited]"
+        },
+        {
+          "tier": 2,
+          "ruleId": "END_LONG_SESSION_SHARE",
+          "week": 7,
+          "observed": "30.4% of weekly volume (35min of 115min)",
+          "expected": "<= 30.0% (i.e. <= 34min)",
+          "note": "Daniels: long run should not exceed 25-30% of weekly volume. [cited]"
+        },
+        {
+          "tier": 2,
+          "ruleId": "END_LONG_SESSION_SHARE",
+          "week": 8,
+          "observed": "43.5% of weekly volume (50min of 115min)",
+          "expected": "<= 30.0% (i.e. <= 34min)",
+          "note": "Daniels: long run should not exceed 25-30% of weekly volume. [cited]"
+        },
+        {
+          "tier": 2,
+          "ruleId": "END_EASY_SHARE",
+          "week": 8,
+          "observed": "2/4 easy (50%)",
+          "expected": ">= 75% of sessions",
+          "note": "Polarized/pyramidal models agree on a large easy base. Counted by session, not time-in-zone. [cited]"
+        },
+        {
+          "tier": 2,
+          "ruleId": "END_LONGEST_JUMP",
+          "week": 2,
+          "observed": "40min",
+          "expected": "<= 38min (110% of 35min)",
+          "note": "Longest-session jump, per Nielsen cohort. NOT the unvalidated weekly-mileage rule. [cited]"
+        },
+        {
+          "tier": 2,
+          "ruleId": "END_LONGEST_JUMP",
+          "week": 3,
+          "observed": "45min",
+          "expected": "<= 44min (110% of 40min)",
+          "note": "Longest-session jump, per Nielsen cohort. NOT the unvalidated weekly-mileage rule. [cited]"
+        },
+        {
+          "tier": 2,
+          "ruleId": "END_LONGEST_JUMP",
+          "week": 5,
+          "observed": "50min",
+          "expected": "<= 49min (110% of 45min)",
+          "note": "Longest-session jump, per Nielsen cohort. NOT the unvalidated weekly-mileage rule. [cited]"
+        },
+        {
+          "tier": 2,
+          "ruleId": "END_TAPER",
+          "week": 8,
+          "observed": "115min total (23% below peak of 150min)",
+          "expected": "total between 60min and 89min",
+          "note": "Bosquet 2007 + PLOS One 2023: volume down 41-60%, intensity and frequency MAINTAINED. [confirmed]"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "violations": [
+        {
+          "tier": 2,
+          "ruleId": "END_LONG_SESSION_SHARE",
+          "week": 3,
+          "observed": "30.3% of weekly volume (44min of 145min)",
+          "expected": "<= 30.0% (i.e. <= 43min)",
+          "note": "Daniels: long run should not exceed 25-30% of weekly volume. [cited]"
+        },
+        {
+          "tier": 2,
+          "ruleId": "END_LONG_SESSION_SHARE",
+          "week": 5,
+          "observed": "32.7% of weekly volume (49min of 150min)",
+          "expected": "<= 30.0% (i.e. <= 45min)",
+          "note": "Daniels: long run should not exceed 25-30% of weekly volume. [cited]"
+        },
+        {
+          "tier": 2,
+          "ruleId": "END_LONG_SESSION_SHARE",
+          "week": 7,
+          "observed": "30.4% of weekly volume (35min of 115min)",
+          "expected": "<= 30.0% (i.e. <= 34min)",
+          "note": "Daniels: long run should not exceed 25-30% of weekly volume. [cited]"
+        },
+        {
+          "tier": 2,
+          "ruleId": "END_LONG_SESSION_SHARE",
+          "week": 8,
+          "observed": "38.2% of weekly volume (34min of 89min)",
+          "expected": "<= 30.0% (i.e. <= 26min)",
+          "note": "Daniels: long run should not exceed 25-30% of weekly volume. [cited]"
+        },
+        {
+          "tier": 2,
+          "ruleId": "END_EASY_SHARE",
+          "week": 8,
+          "observed": "2/4 easy (50%)",
+          "expected": ">= 75% of sessions",
+          "note": "Polarized/pyramidal models agree on a large easy base. Counted by session, not time-in-zone. [cited]"
+        },
+        {
+          "tier": 2,
+          "ruleId": "END_LONGEST_JUMP",
+          "week": 3,
+          "observed": "44min",
+          "expected": "<= 41min (110% of 38min)",
+          "note": "Longest-session jump, per Nielsen cohort. NOT the unvalidated weekly-mileage rule. [cited]"
+        },
+        {
+          "tier": 2,
+          "ruleId": "END_LONGEST_JUMP",
+          "week": 5,
+          "observed": "49min",
+          "expected": "<= 48min (110% of 44min)",
+          "note": "Longest-session jump, per Nielsen cohort. NOT the unvalidated weekly-mileage rule. [cited]"
+        },
+        {
+          "tier": 2,
+          "ruleId": "END_TAPER",
+          "week": 8,
+          "observed": "89min total (41% below peak of 150min)",
+          "expected": "total between 60min and 89min",
+          "note": "Bosquet 2007 + PLOS One 2023: volume down 41-60%, intensity and frequency MAINTAINED. [confirmed]"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "violations": [
+        {
+          "tier": 2,
+          "ruleId": "END_LONG_SESSION_SHARE",
+          "week": 5,
+          "observed": "32.0% of weekly volume (48min of 150min)",
+          "expected": "<= 30.0% (i.e. <= 45min)",
+          "note": "Daniels: long run should not exceed 25-30% of weekly volume. [cited]"
+        },
+        {
+          "tier": 2,
+          "ruleId": "END_LONG_SESSION_SHARE",
+          "week": 7,
+          "observed": "30.4% of weekly volume (35min of 115min)",
+          "expected": "<= 30.0% (i.e. <= 34min)",
+          "note": "Daniels: long run should not exceed 25-30% of weekly volume. [cited]"
+        },
+        {
+          "tier": 2,
+          "ruleId": "END_EASY_SHARE",
+          "week": 8,
+          "observed": "2/4 easy (50%)",
+          "expected": ">= 75% of sessions",
+          "note": "Polarized/pyramidal models agree on a large easy base. Counted by session, not time-in-zone. [cited]"
+        },
+        {
+          "tier": 2,
+          "ruleId": "END_LONGEST_JUMP",
+          "week": 3,
+          "observed": "43min",
+          "expected": "<= 41min (110% of 38min)",
+          "note": "Longest-session jump, per Nielsen cohort. NOT the unvalidated weekly-mileage rule. [cited]"
+        },
+        {
+          "tier": 2,
+          "ruleId": "END_LONGEST_JUMP",
+          "week": 5,
+          "observed": "48min",
+          "expected": "<= 47min (110% of 43min)",
+          "note": "Longest-session jump, per Nielsen cohort. NOT the unvalidated weekly-mileage rule. [cited]"
+        },
+        {
+          "tier": 2,
+          "ruleId": "END_TAPER",
+          "week": 8,
+          "observed": "90min total (40% below peak of 150min)",
+          "expected": "total between 60min and 89min",
+          "note": "Bosquet 2007 + PLOS One 2023: volume down 41-60%, intensity and frequency MAINTAINED. [confirmed]"
+        }
+      ]
+    }
+  ],
+  "trace": [
+    "[10:19:06] START: raw request: \"I can train 4 times a week, about 50 minutes each, never really done structured running before. I want to run a 10k in 8 weeks. No gym, just trainers and a park. Dodgy left knee from years ago.\"",
+    "[10:19:06] INTERPRET: parsing free-text request into a normalised profile",
+    "[10:19:10] INTERPRET: modality=endurance N=4 exp=novice maxMin=50",
+    "[10:19:10] INTERPRET: declared unknowns: availableDays set to null - user did not specify which days of the week they can train",
+    "[10:19:10] GENERATE: requesting a 8-week plan",
+    "[10:19:44] GENERATE: 8 weeks, 32 sessions",
+    "[10:19:44] VALIDATE: round 1 -> 12 violation(s) — tier1(availability)=0, tier2(domain)=12",
+    "[10:19:44] VALIDATE:   [END_LONG_SESSION_SHARE] w3: 31.0% of weekly volume (45min of 145min) (need <= 30.0% (i.e. <= 43min))",
+    "[10:19:44] VALIDATE:   [END_LONG_SESSION_SHARE] w4: 30.4% of weekly volume (35min of 115min) (need <= 30.0% (i.e. <= 34min))",
+    "[10:19:44] VALIDATE:   [END_LONG_SESSION_SHARE] w5: 33.3% of weekly volume (50min of 150min) (need <= 30.0% (i.e. <= 45min))",
+    "[10:19:44] VALIDATE:   [END_EASY_SHARE] w5: 2/4 easy (50%) (need >= 75% of sessions)",
+    "[10:19:44] VALIDATE:   [END_EASY_SHARE] w6: 2/4 easy (50%) (need >= 75% of sessions)",
+    "[10:19:44] VALIDATE:   [END_LONG_SESSION_SHARE] w7: 30.4% of weekly volume (35min of 115min) (need <= 30.0% (i.e. <= 34min))",
+    "[10:19:44] VALIDATE:   [END_LONG_SESSION_SHARE] w8: 43.5% of weekly volume (50min of 115min) (need <= 30.0% (i.e. <= 34min))",
+    "[10:19:44] VALIDATE:   [END_EASY_SHARE] w8: 2/4 easy (50%) (need >= 75% of sessions)",
+    "[10:19:44] VALIDATE:   [END_LONGEST_JUMP] w2: 40min (need <= 38min (110% of 35min))",
+    "[10:19:44] VALIDATE:   [END_LONGEST_JUMP] w3: 45min (need <= 44min (110% of 40min))",
+    "[10:19:44] VALIDATE:   [END_LONGEST_JUMP] w5: 50min (need <= 49min (110% of 45min))",
+    "[10:19:44] VALIDATE:   [END_TAPER] w8: 115min total (23% below peak of 150min) (need total between 60min and 89min)",
+    "[10:19:44] REPAIR: re-generating weeks 3, 4, 5, 6, 7, 8, 2 against 12 violation(s)",
+    "[10:20:13] VALIDATE: round 2 -> 8 violation(s) — tier1(availability)=0, tier2(domain)=8",
+    "[10:20:13] VALIDATE:   [END_LONG_SESSION_SHARE] w3: 30.3% of weekly volume (44min of 145min) (need <= 30.0% (i.e. <= 43min))",
+    "[10:20:13] VALIDATE:   [END_LONG_SESSION_SHARE] w5: 32.7% of weekly volume (49min of 150min) (need <= 30.0% (i.e. <= 45min))",
+    "[10:20:13] VALIDATE:   [END_LONG_SESSION_SHARE] w7: 30.4% of weekly volume (35min of 115min) (need <= 30.0% (i.e. <= 34min))",
+    "[10:20:13] VALIDATE:   [END_LONG_SESSION_SHARE] w8: 38.2% of weekly volume (34min of 89min) (need <= 30.0% (i.e. <= 26min))",
+    "[10:20:13] VALIDATE:   [END_EASY_SHARE] w8: 2/4 easy (50%) (need >= 75% of sessions)",
+    "[10:20:13] VALIDATE:   [END_LONGEST_JUMP] w3: 44min (need <= 41min (110% of 38min))",
+    "[10:20:13] VALIDATE:   [END_LONGEST_JUMP] w5: 49min (need <= 48min (110% of 44min))",
+    "[10:20:13] VALIDATE:   [END_TAPER] w8: 89min total (41% below peak of 150min) (need total between 60min and 89min)",
+    "[10:20:13] REPAIR: re-generating weeks 3, 5, 7, 8 against 8 violation(s)",
+    "[10:20:29] VALIDATE: round 3 -> 6 violation(s) — tier1(availability)=0, tier2(domain)=6",
+    "[10:20:29] VALIDATE:   [END_LONG_SESSION_SHARE] w5: 32.0% of weekly volume (48min of 150min) (need <= 30.0% (i.e. <= 45min))",
+    "[10:20:29] VALIDATE:   [END_LONG_SESSION_SHARE] w7: 30.4% of weekly volume (35min of 115min) (need <= 30.0% (i.e. <= 34min))",
+    "[10:20:29] VALIDATE:   [END_EASY_SHARE] w8: 2/4 easy (50%) (need >= 75% of sessions)",
+    "[10:20:29] VALIDATE:   [END_LONGEST_JUMP] w3: 43min (need <= 41min (110% of 38min))",
+    "[10:20:29] VALIDATE:   [END_LONGEST_JUMP] w5: 48min (need <= 47min (110% of 43min))",
+    "[10:20:29] VALIDATE:   [END_TAPER] w8: 90min total (40% below peak of 150min) (need total between 60min and 89min)",
+    "[10:20:29] DONE: final status: UNRESOLVED (published anyway, with residuals shown)"
+  ],
+  "status": "UNRESOLVED (published anyway, with residuals shown)"
+}
